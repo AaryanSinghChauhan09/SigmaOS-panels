@@ -1,6 +1,6 @@
 ---
 name: sigmaos-panels-maintenance
-description: Maintain SigmaOS-panels (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-panels (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-panels Maintenance & Parity Skill
