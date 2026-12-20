@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Panel layout and position config model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-panels` · Version `0.1.0` · Kind `panel` · Category `Desktop`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
