@@ -1,6 +1,6 @@
 # SigmaOS-panels Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Panel layout and position config model
 
 ## Component contract
 

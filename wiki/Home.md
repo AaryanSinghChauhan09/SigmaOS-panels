@@ -1,10 +1,10 @@
 # SigmaOS-panels
 
-No GitHub description is set; component scope remains unclassified
+Panel layout and position config model
 
 ## Overview
 
-`SigmaOS-panels` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-panels` — Panel layout and position config model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
