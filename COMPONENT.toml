@@ -7,7 +7,7 @@ description = "Panel layout and position config model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-panels"]
 depends_on = []
 
 [maturity]
