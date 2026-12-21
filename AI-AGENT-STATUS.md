@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-panels
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Panel layout and position config model
 - **Implementation:** Rust crate — 3 source file(s), ~729 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
+- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
