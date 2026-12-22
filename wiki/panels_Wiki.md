@@ -4,7 +4,7 @@ Panel layout and position config model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-panels`
 - **Maturity:** Implemented
 - **Language:** rust
 
